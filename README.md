@@ -70,7 +70,7 @@ Overall, Naive Bayes is the most suitable model for this dataset.
 
 🚀 How to Run the Project
 1) Clone the repository:
-   git clone https://github.com/yourusername/CreditWise-Loan-Approval-System.git
+   git clone https://github.com/ishu2293/Credit_Wise_Loan_Approval_System.git
 2) Open Jupyter Lab:
     jupyter lab
 3) Run the notebook:
