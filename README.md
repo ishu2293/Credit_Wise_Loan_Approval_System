@@ -74,7 +74,7 @@ Overall, Naive Bayes is the most suitable model for this dataset.
 2) Open Jupyter Lab:
     jupyter lab
 3) Run the notebook:
-   CreditWise_Loan_Approval.ipynb
+   Credit_wise.ipynb
 
 👩‍💻 Author
 Ishwari Daphal
